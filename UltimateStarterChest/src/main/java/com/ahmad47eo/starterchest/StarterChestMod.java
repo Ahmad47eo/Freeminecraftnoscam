@@ -18,6 +18,7 @@ import net.minecraft.world.level.block.ChestBlock;
 import net.minecraft.world.level.block.entity.ChestBlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
@@ -26,7 +27,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 public final class StarterChestMod {
     public static final String MOD_ID = "starterchest";
 
-    public StarterChestMod(IEventBus modEventBus) {
+    public StarterChestMod(IEventBus modEventBus, ModContainer modContainer) {
         NeoForge.EVENT_BUS.addListener(this::registerCommands);
     }
 
@@ -96,37 +97,32 @@ public final class StarterChestMod {
             new Enchant(Enchantments.MENDING, 1),
             new Enchant(Enchantments.FORTUNE, 3)));
 
-        add(chest, 5, enchanted(level, Items.NETHERITE_AXE,
+        add(chest, 5, enchanted(level, Items.NETHERITE_SHOVEL,
             new Enchant(Enchantments.EFFICIENCY, 5),
             new Enchant(Enchantments.UNBREAKING, 3),
             new Enchant(Enchantments.MENDING, 1)));
 
-        add(chest, 6, enchanted(level, Items.NETHERITE_SHOVEL,
+        add(chest, 6, enchanted(level, Items.NETHERITE_HOE,
             new Enchant(Enchantments.EFFICIENCY, 5),
             new Enchant(Enchantments.UNBREAKING, 3),
             new Enchant(Enchantments.MENDING, 1)));
 
-        add(chest, 7, enchanted(level, Items.NETHERITE_HOE,
-            new Enchant(Enchantments.EFFICIENCY, 5),
-            new Enchant(Enchantments.UNBREAKING, 3),
-            new Enchant(Enchantments.MENDING, 1)));
-
-        add(chest, 8, new ItemStack(Items.GOLDEN_APPLE, 32));
-        add(chest, 9, new ItemStack(Items.COOKED_BEEF, 64));
-        add(chest, 10, new ItemStack(Items.TOTEM_OF_UNDYING, 2));
-        add(chest, 11, new ItemStack(Items.ENDER_PEARL, 16));
-        add(chest, 12, new ItemStack(Items.TORCH, 64));
-        add(chest, 13, new ItemStack(Items.OBSIDIAN, 64));
-        add(chest, 14, new ItemStack(Items.COBBLESTONE, 64));
-        add(chest, 15, new ItemStack(Items.OAK_PLANKS, 64));
-        add(chest, 16, new ItemStack(Items.WATER_BUCKET));
-        add(chest, 17, new ItemStack(Items.LAVA_BUCKET));
-        add(chest, 18, new ItemStack(Items.CRAFTING_TABLE));
-        add(chest, 19, new ItemStack(Items.ENDER_CHEST));
-        add(chest, 20, new ItemStack(Items.EXPERIENCE_BOTTLE, 64));
-        add(chest, 21, new ItemStack(Items.BREAD, 64));
-        add(chest, 22, new ItemStack(Items.LADDER, 64));
-        add(chest, 23, new ItemStack(Items.CHEST, 8));
+        add(chest, 7, new ItemStack(Items.GOLDEN_APPLE, 32));
+        add(chest, 8, new ItemStack(Items.COOKED_BEEF, 64));
+        add(chest, 9, new ItemStack(Items.TOTEM_OF_UNDYING, 2));
+        add(chest, 10, new ItemStack(Items.ENDER_PEARL, 16));
+        add(chest, 11, new ItemStack(Items.TORCH, 64));
+        add(chest, 12, new ItemStack(Items.OBSIDIAN, 64));
+        add(chest, 13, new ItemStack(Items.COBBLESTONE, 64));
+        add(chest, 14, new ItemStack(Items.OAK_PLANKS, 64));
+        add(chest, 15, new ItemStack(Items.WATER_BUCKET));
+        add(chest, 16, new ItemStack(Items.LAVA_BUCKET));
+        add(chest, 17, new ItemStack(Items.CRAFTING_TABLE));
+        add(chest, 18, new ItemStack(Items.ENDER_CHEST));
+        add(chest, 19, new ItemStack(Items.EXPERIENCE_BOTTLE, 64));
+        add(chest, 20, new ItemStack(Items.BREAD, 64));
+        add(chest, 21, new ItemStack(Items.LADDER, 64));
+        add(chest, 22, new ItemStack(Items.CHEST, 8));
 
         chest.setChanged();
         player.sendSystemMessage(Component.literal("Ultimate Starter Chest placed in front of you!"));
