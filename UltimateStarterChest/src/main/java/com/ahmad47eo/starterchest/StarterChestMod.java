@@ -42,7 +42,7 @@ public final class StarterChestMod {
     }
 
     private int placeStarterChest(ServerPlayer player) {
-        ServerLevel level = player.serverLevel();
+        ServerLevel level = (ServerLevel) player.level();
         BlockPos chestPos = player.blockPosition().relative(player.getDirection());
 
         if (!level.getBlockState(chestPos).canBeReplaced()) {
