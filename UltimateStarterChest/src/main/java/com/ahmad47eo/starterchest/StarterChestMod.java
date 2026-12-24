@@ -123,10 +123,10 @@ public final class StarterChestMod {
         add(chest, 17, new ItemStack(Items.LAVA_BUCKET));
         add(chest, 18, new ItemStack(Items.CRAFTING_TABLE));
         add(chest, 19, new ItemStack(Items.ENDER_CHEST));
-        add(chest, 20, new ItemStack(Items.SHIELD));
-        add(chest, 21, new ItemStack(Items.ARROW, 64));
-        add(chest, 22, new ItemStack(Items.EXPERIENCE_BOTTLE, 64));
-        add(chest, 23, new ItemStack(Items.FIREWORK_ROCKET, 64));
+        add(chest, 20, new ItemStack(Items.EXPERIENCE_BOTTLE, 64));
+        add(chest, 21, new ItemStack(Items.BREAD, 64));
+        add(chest, 22, new ItemStack(Items.LADDER, 64));
+        add(chest, 23, new ItemStack(Items.CHEST, 8));
 
         chest.setChanged();
         player.sendSystemMessage(Component.literal("Ultimate Starter Chest placed in front of you!"));
